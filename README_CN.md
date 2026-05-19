@@ -1,3 +1,4 @@
+中文 | [English](./README.md)
 # ECOTE C# to C++ Statements Translator 中文说明
 
 本项目实现了一个手写的 C# 子集到 C++ 的 translator，用于 ECOTE laboratory task。

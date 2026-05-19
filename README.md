@@ -4,9 +4,9 @@
 This project implements a manual translator from a small, method-level subset of
 C# into C++ source code for the ECOTE laboratory task.
 
-The translator is intentionally not a full C# compiler. It reads one or more
-standalone method declarations, builds a small AST, performs limited semantic
-analysis needed by the emitter, and writes one `.cpp` file per valid input file.
+It reads one or more standalone method declarations, builds a small AST, performs 
+limited semantic analysis needed by the emitter, and writes one `.cpp` file per 
+valid input file.
 
 ## Run
 

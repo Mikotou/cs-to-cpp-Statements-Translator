@@ -1,3 +1,4 @@
+[中文文档](./README_CN.md) | English
 # ECOTE C# to C++ Statements Translator
 
 This project implements a manual translator from a small, method-level subset of
